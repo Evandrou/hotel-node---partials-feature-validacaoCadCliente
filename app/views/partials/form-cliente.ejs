@@ -1,4 +1,18 @@
-  <div class="form-horizontal">
+   <% if (typeof errors !== 'undefined' && errors.length > 0) { %>
+
+    <div class="alert alert-danger">
+        <ul>
+            <% errors.forEach(function(error) { %>
+                <li><%= error.msg %></li>
+            <% }); %>
+        </ul>
+    </div>
+
+<% } %>
+
+<div class="form-horizontal">
+    
+    <div class="form-horizontal">
                 <hr />
                 <div class="form-group">
                     <label for="nome" class="control-label col-md-2">Nome</label>
